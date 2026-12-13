@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pranavjeet123.github.io/brightpath-home-tutors-v1.0.0/sitemap.xml
